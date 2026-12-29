@@ -270,7 +270,7 @@ plot_kpi_dashboard(kpis)
 Если у вас есть вопросы по проекту или вы хотите обсудить результаты:
 
 - 📧 **Email**: [vsevolod.prisekin2008@mail.ru]
-
+- Многие другие вопросы (Макс Гущин) https://t.me/max_gus_it
 
 ---
 
